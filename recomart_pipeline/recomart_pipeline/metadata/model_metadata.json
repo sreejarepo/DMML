@@ -1,0 +1,34 @@
+{
+  "model_name": "item_item_cosine_recommender",
+  "input_events": 500,
+  "train_events": 496,
+  "test_events": 4,
+  "metrics": {
+    "Precision@10": 0.0,
+    "Recall@10": 0.0,
+    "HitRate@10": 0.0,
+    "n_test_users": 4,
+    "n_train_events": 496,
+    "n_test_events": 4,
+    "matrix_shape": [
+      50,
+      50
+    ],
+    "data_source": "sqlite_feature_store",
+    "feature_version": "v1",
+    "n_recommendations": 500,
+    "n_users_with_recommendations": 50,
+    "status": "completed_with_fallback"
+  },
+  "matrix_shape": [
+    50,
+    50
+  ],
+  "data_source": "sqlite_feature_store",
+  "feature_version": "v1",
+  "artifacts": {
+    "item_similarity_matrix": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\models\\item_similarity_matrix.csv",
+    "user_recommendations": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\models\\user_recommendations.csv",
+    "metrics": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\models\\metrics.json"
+  }
+}

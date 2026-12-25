@@ -1,0 +1,37 @@
+{
+  "user_features": [
+    "total_events",
+    "unique_items",
+    "avg_event_weight",
+    "avg_rating",
+    "activity_frequency"
+  ],
+  "item_features": [
+    "itemid",
+    "interaction_count",
+    "total_score",
+    "avg_score",
+    "categoryid",
+    "popularity_score",
+    "sentiment_score",
+    "avg_user_rating"
+  ],
+  "interaction_features": [
+    "visitorid",
+    "itemid",
+    "interaction_score",
+    "event_count",
+    "last_event_time",
+    "user_activity_level",
+    "avg_score",
+    "item_popularity",
+    "recency_days"
+  ],
+  "cooccurrence_features": [
+    "itemid_1",
+    "itemid_2",
+    "cooccurrence_count",
+    "cooccurrence_strength"
+  ],
+  "warehouse": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\warehouse\\recommendation_features.db"
+}

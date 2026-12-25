@@ -1,0 +1,13 @@
+{
+  "dataset_name": "events_prepared",
+  "dataset_version": "v1",
+  "data_source": "clickstream CSV + external API",
+  "ingestion_date": "2026-04-26T21:38:00Z",
+  "file_path": "data/processed/events_prepared.csv",
+  "applied_transformations": [
+    "removed duplicates",
+    "parsed timestamps",
+    "mapped events to event_weight",
+    "merged external popularity features"
+  ]
+}

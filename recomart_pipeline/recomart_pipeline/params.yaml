@@ -1,0 +1,6 @@
+feature_engineering:
+  input_path: data/processed
+  output_db: data/warehouse/feature_store.db
+
+train:
+  top_k: 10

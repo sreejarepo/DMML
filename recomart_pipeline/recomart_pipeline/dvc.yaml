@@ -1,0 +1,43 @@
+stages:
+  ingest:
+    cmd: python src/ingest.py
+    deps:
+      - src/ingest.py
+    outs:
+      - data/raw
+
+  validate:
+    cmd: python src/validate.py
+    deps:
+      - src/validate.py
+      - data/raw
+    outs:
+      - data/validated
+      - metadata/data_quality_report.json
+
+  prepare:
+    cmd: python src/prepare.py
+    deps:
+      - src/prepare.py
+      - data/validated
+    outs:
+      - data/processed
+
+  feature_engineering:
+    cmd: python src/feature_engineering.py
+    deps:
+      - src/feature_engineering.py
+      - data/processed
+    outs:
+      - data/features
+      - metadata/feature_registry.json
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - data/features
+      - data/processed
+    outs:
+      - data/models
+      - metadata/model_metadata.json

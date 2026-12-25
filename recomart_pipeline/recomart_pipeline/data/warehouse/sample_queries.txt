@@ -1,0 +1,27 @@
+-- Top active users
+SELECT visitorid, total_events FROM users ORDER BY total_events DESC LIMIT 10;
+
+-- Most popular items
+SELECT itemid, interaction_count, popularity_score FROM items
+ORDER BY interaction_count DESC LIMIT 10;
+
+-- Recent interactions
+SELECT * FROM interactions ---WHERE recency_days < 1000
+ORDER BY last_event_time DESC LIMIT 20;
+
+-- Sample user feature retrieval
+SELECT visitorid, total_events, unique_items, avg_event_weight, avg_rating, activity_frequency
+FROM users
+WHERE Feature_version = 'v1';
+
+-- Sample user-item interaction feature retrieval
+SELECT visitorid, itemid, interaction_score, event_count, recency_days,
+       user_activity_level, item_popularity, item_avg_score
+FROM interactions
+WHERE --visitorid = 570 AND itemid = 465470 AND
+feature_version = 'v1';
+
+SELECT table_name, feature_name, source_table, source_column, transformation_logic, feature_version
+FROM feature_metadata
+WHERE table_name = 'users' AND feature_version = 'v1';
+

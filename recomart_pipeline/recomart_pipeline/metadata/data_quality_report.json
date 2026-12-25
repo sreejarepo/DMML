@@ -1,0 +1,240 @@
+{
+  "run_date": "2026-04-29",
+  "input_storage_layout": "data/raw/{source}/{file_type}/{YYYY-MM-DD}/",
+  "validated_output_path": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\validated",
+  "datasets_validated": [
+    "events",
+    "category_tree",
+    "item_properties_part1",
+    "item_properties_part2",
+    "external_products"
+  ],
+  "reports": [
+    {
+      "dataset": "events",
+      "profile": {
+        "dataset": "events",
+        "rows": 500,
+        "columns": [
+          "timestamp",
+          "visitorid",
+          "event",
+          "itemid",
+          "transactionid"
+        ],
+        "missing_values": {
+          "timestamp": 0,
+          "visitorid": 0,
+          "event": 0,
+          "itemid": 0,
+          "transactionid": 496
+        },
+        "duplicate_rows": 0
+      },
+      "schema_validation": {
+        "expected_columns": [
+          "timestamp",
+          "visitorid",
+          "event",
+          "itemid",
+          "transactionid"
+        ],
+        "actual_columns": [
+          "timestamp",
+          "visitorid",
+          "event",
+          "itemid",
+          "transactionid"
+        ],
+        "missing_columns": [],
+        "extra_columns": [],
+        "schema_match": true
+      },
+      "business_rules": {
+        "invalid_event_type_count": 0,
+        "invalid_event_types": [],
+        "invalid_timestamp_count": 0,
+        "negative_timestamp_count": 0,
+        "invalid_visitorid_count": 0,
+        "invalid_itemid_count": 0
+      }
+    },
+    {
+      "dataset": "category_tree",
+      "profile": {
+        "dataset": "category_tree",
+        "rows": 1669,
+        "columns": [
+          "categoryid",
+          "parentid"
+        ],
+        "missing_values": {
+          "categoryid": 0,
+          "parentid": 25
+        },
+        "duplicate_rows": 0
+      },
+      "schema_validation": {
+        "expected_columns": [
+          "categoryid",
+          "parentid"
+        ],
+        "actual_columns": [
+          "categoryid",
+          "parentid"
+        ],
+        "missing_columns": [],
+        "extra_columns": [],
+        "schema_match": true
+      },
+      "business_rules": {}
+    },
+    {
+      "dataset": "item_properties_part1",
+      "profile": {
+        "dataset": "item_properties_part1",
+        "rows": 10999999,
+        "columns": [
+          "timestamp",
+          "itemid",
+          "property",
+          "value"
+        ],
+        "missing_values": {
+          "timestamp": 0,
+          "itemid": 0,
+          "property": 0,
+          "value": 0
+        },
+        "duplicate_rows": 0
+      },
+      "schema_validation": {
+        "expected_columns": [
+          "timestamp",
+          "itemid",
+          "property",
+          "value"
+        ],
+        "actual_columns": [
+          "timestamp",
+          "itemid",
+          "property",
+          "value"
+        ],
+        "missing_columns": [],
+        "extra_columns": [],
+        "schema_match": true
+      },
+      "business_rules": {}
+    },
+    {
+      "dataset": "item_properties_part2",
+      "profile": {
+        "dataset": "item_properties_part2",
+        "rows": 9275903,
+        "columns": [
+          "timestamp",
+          "itemid",
+          "property",
+          "value"
+        ],
+        "missing_values": {
+          "timestamp": 0,
+          "itemid": 0,
+          "property": 0,
+          "value": 0
+        },
+        "duplicate_rows": 0
+      },
+      "schema_validation": {
+        "expected_columns": [
+          "timestamp",
+          "itemid",
+          "property",
+          "value"
+        ],
+        "actual_columns": [
+          "timestamp",
+          "itemid",
+          "property",
+          "value"
+        ],
+        "missing_columns": [],
+        "extra_columns": [],
+        "schema_match": true
+      },
+      "business_rules": {}
+    },
+    {
+      "dataset": "external_products",
+      "profile": {
+        "dataset": "external_products",
+        "rows": 100,
+        "columns": [
+          "external_product_id",
+          "title",
+          "category",
+          "brand",
+          "price",
+          "rating",
+          "stock",
+          "popularity_score",
+          "sentiment_score",
+          "source_api",
+          "fetched_at"
+        ],
+        "missing_values": {
+          "external_product_id": 0,
+          "title": 0,
+          "category": 0,
+          "brand": 62,
+          "price": 0,
+          "rating": 0,
+          "stock": 0,
+          "popularity_score": 0,
+          "sentiment_score": 0,
+          "source_api": 0,
+          "fetched_at": 0
+        },
+        "duplicate_rows": 0
+      },
+      "schema_validation": {
+        "expected_columns": [],
+        "actual_columns": [
+          "external_product_id",
+          "title",
+          "category",
+          "brand",
+          "price",
+          "rating",
+          "stock",
+          "popularity_score",
+          "sentiment_score",
+          "source_api",
+          "fetched_at"
+        ],
+        "missing_columns": [],
+        "extra_columns": [
+          "external_product_id",
+          "title",
+          "category",
+          "brand",
+          "price",
+          "rating",
+          "stock",
+          "popularity_score",
+          "sentiment_score",
+          "source_api",
+          "fetched_at"
+        ],
+        "schema_match": true
+      },
+      "business_rules": {
+        "invalid_price_count": 0,
+        "negative_price_count": 0,
+        "invalid_rating_count": 0,
+        "rating_out_of_range_count": 0
+      }
+    }
+  ]
+}

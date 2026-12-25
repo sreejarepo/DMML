@@ -1,0 +1,104 @@
+schema: '2.0'
+stages:
+  ingest:
+    cmd: python src/ingest.py
+    deps:
+    - path: src/ingest.py
+      hash: md5
+      md5: 202c9c2bc773b48a7d3f66e995610c1e
+      size: 4843
+    outs:
+    - path: data/raw
+      hash: md5
+      md5: 449b23880e274464669dd7657c75881f.dir
+      size: 893702079
+      nfiles: 10
+  validate:
+    cmd: python src/validate.py
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 449b23880e274464669dd7657c75881f.dir
+      size: 893702079
+      nfiles: 10
+    - path: src/validate.py
+      hash: md5
+      md5: f31b5afa9e87a0d115a91f8c68351d9e
+      size: 6840
+    outs:
+    - path: data/validated
+      hash: md5
+      md5: d325bc224cf3b9e8236554585bf8665f.dir
+      size: 924381190
+      nfiles: 6
+    - path: metadata/data_quality_report.json
+      hash: md5
+      md5: 298f53be8e1d0b4f93c937ef4cf973d0
+      size: 5774
+  prepare:
+    cmd: python src/prepare.py
+    deps:
+    - path: data/validated
+      hash: md5
+      md5: d325bc224cf3b9e8236554585bf8665f.dir
+      size: 924381190
+      nfiles: 6
+    - path: src/prepare.py
+      hash: md5
+      md5: 3a3b94bc1c0d2df2720ad61162736246
+      size: 11824
+    outs:
+    - path: data/processed
+      hash: md5
+      md5: 18a3dcc4bf678d1aeafe2ca2503b8807.dir
+      size: 2971476913
+      nfiles: 9
+  feature_engineering:
+    cmd: python src/feature_engineering.py
+    deps:
+    - path: data/processed
+      hash: md5
+      md5: 18a3dcc4bf678d1aeafe2ca2503b8807.dir
+      size: 2971476913
+      nfiles: 9
+    - path: src/feature_engineering.py
+      hash: md5
+      md5: 77d69574fd061b290c84b19280d33e82
+      size: 33481
+    outs:
+    - path: data/features
+      hash: md5
+      md5: 4c504fb4b345067d8b8f3cd4c811f0e1.dir
+      size: 217205
+      nfiles: 8
+    - path: metadata/feature_registry.json
+      hash: md5
+      md5: 8a6e621139506ab839fdda428faf31dd
+      size: 1546
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/features
+      hash: md5
+      md5: 4c504fb4b345067d8b8f3cd4c811f0e1.dir
+      size: 217205
+      nfiles: 8
+    - path: data/processed
+      hash: md5
+      md5: 18a3dcc4bf678d1aeafe2ca2503b8807.dir
+      size: 2971476913
+      nfiles: 9
+    - path: src/train.py
+      hash: md5
+      md5: f6cb38d9f03d324ea3a2f15e4a2b4f6b
+      size: 15379
+    outs:
+    - path: data/models
+      hash: md5
+      md5: fb0f04f81dfcc389bd86f00cd14df5af.dir
+      size: 38129727
+      nfiles: 3
+    - path: metadata/model_metadata.json
+      hash: md5
+      md5: b43f6352065d896b34787d8befa942a4
+      size: 531

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+mlruns/
+.dvc/
+data/raw/
+data/validated/
+data/processed/
+data/features/
+data/models/
+logs/*.log

@@ -1,0 +1,19 @@
+{
+  "stage": "ingestion",
+  "run_date": "2026-04-29",
+  "sources": [
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\files\\events.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\files\\category_tree.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\files\\item_properties_part1.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\files\\item_properties_part2.csv",
+    "https://dummyjson.com/products"
+  ],
+  "outputs": [
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\retailrocket\\csv\\2026-04-29\\events.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\retailrocket\\csv\\2026-04-29\\category_tree.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\retailrocket\\csv\\2026-04-29\\item_properties_part1.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\retailrocket\\csv\\2026-04-29\\item_properties_part2.csv",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\external\\json\\2026-04-29\\products_api_raw_20260429_153912.json",
+    "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\external\\csv\\2026-04-29\\products_api_20260429_153912.csv"
+  ]
+}

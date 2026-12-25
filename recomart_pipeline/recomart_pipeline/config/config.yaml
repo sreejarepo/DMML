@@ -1,0 +1,9 @@
+base_data_dir: "C:/Users/Sreeja/PycharmProjects/DMML/files"
+project_root: "."
+event_weight_map:
+  view: 1.0
+  addtocart: 3.0
+  transaction: 5.0
+evaluation:
+  top_k: 10
+  holdout_days: 7

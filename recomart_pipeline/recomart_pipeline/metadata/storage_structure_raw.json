@@ -1,0 +1,15 @@
+{
+  "layer": "raw",
+  "storage_type": "local filesystem",
+  "partitioning_strategy": [
+    "source",
+    "file_type",
+    "run_date"
+  ],
+  "layout": "data/raw/{source}/{file_type}/{YYYY-MM-DD}/",
+  "sources": {
+    "retailrocket": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\retailrocket\\csv\\2026-04-29",
+    "external_json": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\external\\json\\2026-04-29",
+    "external_csv": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\raw\\external\\csv\\2026-04-29"
+  }
+}

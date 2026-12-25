@@ -1,0 +1,62 @@
+{
+  "store_type": "custom_metadata_registry",
+  "backend": "sqlite",
+  "database_path": "C:\\Users\\Sreeja\\PycharmProjects\\DMML\\recomart_pipeline\\recomart_pipeline\\data\\warehouse\\recommendation_features.db",
+  "current_feature_version": "v1",
+  "snapshot_timestamp": "2026-04-29T10:27:39.509835+00:00",
+  "tables": {
+    "users": [
+      "visitorid",
+      "total_events",
+      "unique_items",
+      "avg_event_weight",
+      "avg_rating",
+      "activity_frequency",
+      "snapshot_timestamp",
+      "feature_version"
+    ],
+    "items": [
+      "itemid",
+      "interaction_count",
+      "total_score",
+      "avg_score",
+      "categoryid",
+      "popularity_score",
+      "sentiment_score",
+      "avg_user_rating",
+      "snapshot_timestamp",
+      "feature_version"
+    ],
+    "interactions": [
+      "visitorid",
+      "itemid",
+      "interaction_score",
+      "event_count",
+      "last_event_time",
+      "user_activity_level",
+      "item_avg_score",
+      "item_popularity",
+      "recency_days",
+      "snapshot_timestamp",
+      "feature_version"
+    ],
+    "item_cooccurrences": [
+      "itemid_1",
+      "itemid_2",
+      "cooccurrence_count",
+      "cooccurrence_strength",
+      "snapshot_timestamp",
+      "feature_version"
+    ],
+    "feature_metadata": [
+      "table_name",
+      "feature_name",
+      "entity_key",
+      "source_table",
+      "source_column",
+      "transformation_logic",
+      "feature_version",
+      "snapshot_timestamp"
+    ]
+  }
+}

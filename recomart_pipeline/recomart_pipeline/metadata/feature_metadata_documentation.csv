@@ -1,0 +1,21 @@
+table_name,feature_name,entity_key,source_table,source_column,transformation_logic,feature_version,snapshot_timestamp
+users,total_events,visitorid,events_prepared.csv,event,count of events grouped by visitorid,v1,2026-04-29T10:27:39.509835+00:00
+users,unique_items,visitorid,events_prepared.csv,itemid,nunique of itemid grouped by visitorid,v1,2026-04-29T10:27:39.509835+00:00
+users,avg_event_weight,visitorid,events_prepared.csv,event_weight,mean event_weight grouped by visitorid,v1,2026-04-29T10:27:39.509835+00:00
+users,avg_rating,visitorid,interactions_prepared.csv,interaction_score,mean interaction_score grouped by visitorid,v1,2026-04-29T10:27:39.509835+00:00
+users,activity_frequency,visitorid,derived,"total_events, unique_items",total_events / unique_items,v1,2026-04-29T10:27:39.509835+00:00
+items,interaction_count,itemid,interactions_prepared.csv,interaction_score,count of interaction_score grouped by itemid,v1,2026-04-29T10:27:39.509835+00:00
+items,total_score,itemid,interactions_prepared.csv,interaction_score,sum of interaction_score grouped by itemid,v1,2026-04-29T10:27:39.509835+00:00
+items,avg_score,itemid,interactions_prepared.csv,interaction_score,mean interaction_score grouped by itemid,v1,2026-04-29T10:27:39.509835+00:00
+items,categoryid,itemid,items_prepared.csv,categoryid,copied from prepared item features,v1,2026-04-29T10:27:39.509835+00:00
+items,popularity_score,itemid,items_prepared.csv,popularity_score,external popularity feature merged on itemid,v1,2026-04-29T10:27:39.509835+00:00
+items,sentiment_score,itemid,items_prepared.csv,sentiment_score,external sentiment feature merged on itemid,v1,2026-04-29T10:27:39.509835+00:00
+interactions,interaction_score,"visitorid,itemid",interactions_prepared.csv,interaction_score,copied from prepared interactions,v1,2026-04-29T10:27:39.509835+00:00
+interactions,event_count,"visitorid,itemid",interactions_prepared.csv,event_count,copied from prepared interactions,v1,2026-04-29T10:27:39.509835+00:00
+interactions,last_event_time,"visitorid,itemid",interactions_prepared.csv,last_event_time,latest event timestamp per user-item pair,v1,2026-04-29T10:27:39.509835+00:00
+interactions,recency_days,"visitorid,itemid",interactions_prepared.csv,last_event_time,current_timestamp - last_event_time in days,v1,2026-04-29T10:27:39.509835+00:00
+interactions,user_activity_level,"visitorid,itemid",users feature table,activity_frequency,joined from users table by visitorid,v1,2026-04-29T10:27:39.509835+00:00
+interactions,item_popularity,"visitorid,itemid",items feature table,popularity_score,joined from items table by itemid,v1,2026-04-29T10:27:39.509835+00:00
+interactions,item_avg_score,"visitorid,itemid",items feature table,avg_score,joined from items table by itemid,v1,2026-04-29T10:27:39.509835+00:00
+item_cooccurrences,cooccurrence_count,"itemid_1,itemid_2",events_prepared.csv,"visitorid,itemid",count of user-level item pair co-occurrences,v1,2026-04-29T10:27:39.509835+00:00
+item_cooccurrences,cooccurrence_strength,"itemid_1,itemid_2",events_prepared.csv,"visitorid,itemid",pairwise co-occurrence count divided by unique users,v1,2026-04-29T10:27:39.509835+00:00
